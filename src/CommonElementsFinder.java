@@ -15,7 +15,6 @@ public class CommonElementsFinder {
      * @return a Set<Integer> containing the integers that are present in both arrays
      */
     public static Set<Integer> findCommonElements(int[] array1, int[] array2) {
-        // TODO
         Set<Integer> commonElementsSet = new HashSet<>();
 
         for(int i = 0; i < array1.length; i++)
